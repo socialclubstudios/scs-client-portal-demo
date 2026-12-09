@@ -1,0 +1,67 @@
+{
+  "r-fp-phone": {
+    "steps": 17,
+    "time": "5 minutes",
+    "thumb": false
+  },
+  "r-fp-phone-new": {
+    "steps": 12,
+    "time": "2 minutes",
+    "thumb": true
+  },
+  "r-fp-calendar": {
+    "steps": 14,
+    "time": "2 minutes",
+    "thumb": false
+  },
+  "r-fp-zoom": {
+    "steps": 9,
+    "time": "3 minutes",
+    "thumb": false
+  },
+  "r-fp-availability": {
+    "steps": 8,
+    "time": "34 seconds",
+    "thumb": true
+  },
+  "r-fp-leadtime": {
+    "steps": 8,
+    "time": "2 minutes",
+    "thumb": true
+  },
+  "r-meta-invite": {
+    "steps": 11,
+    "time": "22 seconds",
+    "thumb": true
+  },
+  "r-meta-payment": {
+    "steps": 11,
+    "time": "30 seconds",
+    "thumb": true
+  },
+  "r-meta-instagram": {
+    "steps": 5,
+    "time": "35 seconds",
+    "thumb": true
+  },
+  "r-meta-adsverify": {
+    "steps": 2,
+    "time": "60 seconds",
+    "thumb": true
+  },
+  "r-meta-bizverify": {
+    "steps": 9,
+    "time": "34 seconds",
+    "thumb": true
+  },
+  "r-hubspot-admin": {
+    "steps": 9,
+    "time": "56 seconds",
+    "thumb": true
+  },
+  "r-calendly": {
+    "steps": 3,
+    "time": "6 seconds",
+    "thumb": true
+  }
+}
